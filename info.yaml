@@ -1,5 +1,5 @@
 # Tiny Tapeout project information
-project: TakaALU5b
+project:
   title:        "TakaALU5b"      # Project title
   author:       "Andres Ramos Calderon"      # Your name
   discord:      "foxfire586"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
